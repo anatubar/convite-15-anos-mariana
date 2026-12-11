@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061638">
+<title>Mariana • 15 anos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#061638;--blue:#0b2450;--gold:#f6dca0;--white:#fff9ee}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#020b20;color:var(--white);font-family:"Cormorant Garamond",Georgia,serif}
+.page{min-height:100vh;overflow:hidden;position:relative;background:radial-gradient(ellipse at 18% 18%,rgba(55,104,171,.35),transparent 32%),radial-gradient(ellipse at 80% 62%,rgba(45,85,150,.3),transparent 38%),linear-gradient(155deg,#071b40 0%,#061333 55%,#020b20 100%)}
+.page:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.8;background-image:radial-gradient(1px 1px at 8% 12%,#fff,transparent),radial-gradient(2px 2px at 20% 30%,#f9e5b4,transparent),radial-gradient(1px 1px at 35% 8%,#fff,transparent),radial-gradient(2px 2px at 72% 16%,#fff,transparent),radial-gradient(1px 1px at 86% 29%,#f9e5b4,transparent),radial-gradient(1px 1px at 58% 44%,#fff,transparent),radial-gradient(2px 2px at 12% 66%,#fff,transparent),radial-gradient(1px 1px at 92% 78%,#fff,transparent),radial-gradient(1px 1px at 43% 84%,#f9e5b4,transparent);background-size:260px 230px}
+.frame{position:relative;z-index:1;width:min(100%,760px);margin:auto;padding:22px 18px 46px}
+.invite{position:relative;border:1px solid rgba(246,220,160,.65);outline:1px solid rgba(246,220,160,.24);outline-offset:7px;padding:34px 24px 42px;text-align:center;min-height:100vh}
+.twinkle{position:absolute;color:var(--gold);font-size:25px;text-shadow:0 0 14px #fff2c7;animation:glow 2.8s ease-in-out infinite alternate}
+.t1{top:35px;left:7%}.t2{top:130px;right:8%;font-size:18px}.t3{top:420px;left:4%;font-size:17px}.t4{bottom:150px;right:6%}
+@keyframes glow{to{opacity:.45;text-shadow:0 0 25px #fff}}
+.crown{font-size:35px;color:var(--gold);margin:0 0 12px;text-shadow:0 0 18px #f6dca055}
+.kicker{letter-spacing:.34em;text-transform:uppercase;font-size:clamp(14px,3vw,20px);color:#f8e8c5;margin:8px 0}
+.name{font-family:"Great Vibes",cursive;font-size:clamp(76px,17vw,142px);line-height:.95;color:#ffe4ae;text-shadow:0 3px 0 #8f6b3c,0 0 20px #ffe8bb66;margin:12px 0 2px;font-weight:400}
+.age{font-size:clamp(25px,6vw,38px);letter-spacing:.45em;text-indent:.45em;color:#f8e6bf;margin:10px 0 24px}
+.ornament{color:var(--gold);letter-spacing:1em;margin:20px 0;font-size:22px}
+.intro{font-size:clamp(21px,4.5vw,29px);line-height:1.3;max-width:560px;margin:0 auto 25px}
+.pool{display:inline-block;border:1px solid rgba(246,220,160,.75);border-radius:999px;padding:9px 20px;color:#ffe7b5;letter-spacing:.14em;text-transform:uppercase;font-size:15px;margin:3px 0 25px;background:#ffffff08}
+.pool small{display:block;letter-spacing:.04em;text-transform:none;font-size:17px;margin-top:3px}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:24px auto 0;max-width:600px;border-top:1px solid #d9c28a88;border-bottom:1px solid #d9c28a88}
+.detail{padding:19px 12px;border-bottom:1px solid #d9c28a55}
+.detail:nth-child(odd){border-right:1px solid #d9c28a55}
+.detail:nth-last-child(-n+2){border-bottom:0}
+.label{font-size:14px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.value{font-size:clamp(20px,4.3vw,27px);line-height:1.15}
+.address{grid-column:1/-1;border-right:0!important}
+.count-title{letter-spacing:.22em;text-transform:uppercase;color:#f4dfb3;font-size:16px;margin:30px 0 14px}
+.countdown{display:flex;justify-content:center;gap:10px;margin:0 auto 24px}
+.timebox{border:1px solid #e9d49d88;min-width:67px;padding:10px 7px;background:#ffffff08}
+.timebox strong{display:block;font-size:30px;font-weight:500}
+.timebox span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#f6dfb4}
+.buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:22px auto 32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;min-height:50px;border:1px solid var(--gold);background:linear-gradient(135deg,#fff0c9,#d8b77b);color:#102347;text-decoration:none;font:600 20px "Cormorant Garamond",serif;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 20px #f6dca055}
+.btn.secondary{background:transparent;color:#ffe8bb}
+.rsvp{border-top:1px solid #d9c28a77;padding-top:25px;margin-top:22px}
+.script{font-family:"Great Vibes",cursive;font-size:clamp(43px,9vw,68px);color:#ffe0a0;margin:0 0 5px}
+.rsvp p{font-size:22px;margin:8px 0 18px}
+input{width:min(100%,480px);padding:15px 17px;border:1px solid #e8d49e;background:#fffaf0;color:#102347;font:20px "Cormorant Garamond",serif;outline:none}
+input::placeholder{color:#8b806e}
+.note{font-size:18px;color:#f4e3c2;margin:17px 0 0}
+.castle{position:absolute;right:0;top:175px;width:110px;height:190px;opacity:.35;pointer-events:none}
+.castle svg{width:100%;height:100%;fill:#8ba5d4}
+.clouds{position:absolute;bottom:0;left:-20px;width:65%;height:90px;opacity:.13;background:radial-gradient(ellipse at 20% 100%,#fff 0 20%,transparent 21%),radial-gradient(ellipse at 42% 100%,#fff 0 25%,transparent 26%),radial-gradient(ellipse at 65% 100%,#fff 0 19%,transparent 20%)}
+@media(max-width:520px){.frame{padding:14px 12px 28px}.invite{padding:30px 15px 35px}.details{grid-template-columns:1fr}.detail,.detail:nth-child(odd){border-right:0;border-bottom:1px solid #d9c28a55}.detail:last-child{border-bottom:0}.address{grid-column:auto}.castle{width:75px;right:-8px;top:210px;opacity:.2}.timebox{min-width:62px}.timebox strong{font-size:26px}}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="frame"><section class="invite">
+<span class="twinkle t1">✦</span><span class="twinkle t2">✧</span><span class="twinkle t3">✦</span><span class="twinkle t4">✧</span>
+<div class="castle" aria-hidden="true"><svg viewBox="0 0 120 200"><path d="M8 190V75h18V40h12v35h18V18h12v57h18V48h12v27h14v115z"/><path d="M52 190v-42q8-22 16 0v42" fill="#071a3d"/><path d="M0 190h120v10H0z"/></svg></div>
+<div class="crown">♕</div>
+<div class="kicker">Convite especial para as meninas</div>
+<div class="kicker">Você está convidada!</div>
+<h1 class="name">Mariana</h1>
+<div class="age">15 ANOS</div>
+<p class="intro">Meninas, quero comemorar meus 15 anos com vocês em um dia cheio de alegria, diversão e momentos especiais!</p>
+<div class="ornament">✧ ☆ ✧</div>
+<div class="pool">☀ Pool Party — das meninas ☀<small>Das 10h30 às 17h • Festa na piscina!</small></div>
+<p class="intro" style="font-size:22px;margin:0 auto 22px">Às 17h, encerramos a piscina e começamos a nos organizar e nos arrumar para a festa de 15 anos da Mariana, que vai das 17h às 20h. 💙</p>
+<div class="details">
+<div class="detail"><div class="label">Data</div><div class="value">29 de dezembro de 2026<br>terça-feira</div></div>
+<div class="detail"><div class="label">Pool party</div><div class="value">10h30 às 17h</div></div>
+<div class="detail"><div class="label">A partir das 17h</div><div class="value">Festa de 15 anos • das 17h às 20h</div></div>
+<div class="detail address"><div class="label">Local</div><div class="value">Rua Barros Cassal, 309<br>Itaquera — São Paulo/SP</div></div>
+</div>
+<div class="count-title">A contagem regressiva começou</div>
+<div class="countdown" aria-label="Contagem regressiva">
+<div class="timebox"><strong id="days">--</strong><span>Dias</span></div>
+<div class="timebox"><strong id="hours">--</strong><span>Horas</span></div>
+<div class="timebox"><strong id="mins">--</strong><span>Min</span></div>
+<div class="timebox"><strong id="secs">--</strong><span>Seg</span></div>
+</div>
+<div class="buttons">
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Rua+Barros+Cassal%2C+309%2C+Itaquera%2C+S%C3%A3o+Paulo%2C+SP" target="_blank" rel="noopener">⌖ Ver localização</a>
+<button class="btn secondary" id="saveDate" type="button">＋ Salvar data</button>
+</div>
+<div class="rsvp">
+<h2 class="script">Confirme sua presença</h2>
+<p>Vai ser ainda mais especial com você lá!</p>
+<input id="guestName" type="text" autocomplete="name" placeholder="Seu nome" aria-label="Seu nome">
+<div class="buttons">
+<button class="btn" id="confirm" type="button">♡ Confirmar pelo WhatsApp</button>
+</div>
+<p class="note">Prepare seu look de piscina e, se quiser, traga sua roupa de banho! 💦</p>
+<p class="note">Com carinho, esperamos por você ✨</p>
+</div>
+<div class="clouds" aria-hidden="true"></div>
+</section></div></main>
+<script>
+const eventDate = new Date("2026-12-29T10:30:00-03:00");
+function updateCountdown(){
+ const diff=eventDate-new Date();
+ if(diff<=0){["days","hours","mins","secs"].forEach(id=>document.getElementById(id).textContent="00");return;}
+ const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+ document.getElementById("days").textContent=String(d).padStart(2,"0");
+ document.getElementById("hours").textContent=String(h).padStart(2,"0");
+ document.getElementById("mins").textContent=String(m).padStart(2,"0");
+ document.getElementById("secs").textContent=String(s).padStart(2,"0");
+}
+updateCountdown();setInterval(updateCountdown,1000);
+function guestMessage(){
+ const name=document.getElementById("guestName").value.trim();
+ if(!name){document.getElementById("guestName").focus();alert("Digite seu nome para confirmar sua presença.");return null;}
+ return \`Olá! Aqui é \${name}. 💙 Gostaria de confirmar minha presença na festa de 15 anos da Mariana, no dia 29/12/2026, às 17h.\`;
+}
+document.getElementById("confirm").addEventListener("click",()=>{
+ const msg=guestMessage();if(!msg)return;
+ window.open("https://wa.me/5511988870453?text="+encodeURIComponent(msg),"_blank","noopener");
+});
+document.getElementById("saveDate").addEventListener("click",()=>{
+ const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Mariana 15 anos//PT-BR","BEGIN:VEVENT","UID:mariana15-20261229T170000","DTSTAMP:20261211T120000Z","DTSTART:20261229T133000Z","DTEND:20261229T230000Z","SUMMARY:15 anos da Mariana - Pool Party","LOCATION:Rua Barros Cassal\\, 309\\, Itaquera\\, São Paulo/SP","DESCRIPTION:Pool party das meninas das 10h30 às 17h. Festa de 15 anos da Mariana das 17h às 20h.","END:VEVENT","END:VCALENDAR"].join("\\r\\n");
+ const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");
+ a.href=url;a.download="aniversario-mariana-15-anos.ics";a.click();URL.revokeObjectURL(url);
+});
+</script>
+</body></html>
